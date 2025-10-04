@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Technology",
+    "description": "Latest gadgets, AI tools, and tech innovations.",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+  },
+  {
+    "id": 2,
+    "name": "Travel",
+    "description": "Explore beautiful destinations around the world.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "id": 3,
+    "name": "Food",
+    "description": "Delicious recipes and food photography inspiration.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+  },
+  {
+    "id": 4,
+    "name": "Fashion",
+    "description": "Trendy outfits and fashion tips for all seasons.",
+    "image": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd47"
+  },
+  {
+    "id": 5,
+    "name": "Health",
+    "description": "Fitness, wellness, and healthy lifestyle guides.",
+    "image": "https://images.unsplash.com/photo-1518611012118-f0c5d2b1b8a0"
+  },
+  {
+    "id": 6,
+    "name": "Business",
+    "description": "Insights on startups, marketing, and entrepreneurship.",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf"
+  },
+  {
+    "id": 7,
+    "name": "Education",
+    "description": "Learning resources and online course recommendations.",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b"
+  },
+  {
+    "id": 8,
+    "name": "Entertainment",
+    "description": "Movies, music, and trending pop culture news.",
+    "image": "https://images.unsplash.com/photo-1515169067865-5387ec356754"
+  }
+]
