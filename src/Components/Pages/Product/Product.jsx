@@ -1,6 +1,7 @@
 import React from 'react';
 
 const Product = () => {
+   
     return (
         <div>
             <div className="hero bg-base-200 min-h-screen">
